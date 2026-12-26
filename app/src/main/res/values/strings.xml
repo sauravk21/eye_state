@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Eye State</string>
+    <string name="intro">Choose a photo to check whether each eye is open or closed.</string>
+    <string name="choose_photo">Choose photo</string>
+    <string name="photo_description">Selected photo</string>
+    <string name="analyzing">Analyzing photo…</string>
+    <string name="no_photo_picker">No photo picker is available on this device.</string>
+    <string name="photo_error">This photo could not be opened. Try another image.</string>
+    <string name="detection_error">Analysis failed. Try choosing the photo again.</string>
+    <string name="no_face">No face found. Try a clear photo with a larger face.</string>
+    <string name="results_title">Eye results</string>
+    <string name="face_number">Face %1$d</string>
+    <string name="left_eye">Left eye</string>
+    <string name="right_eye">Right eye</string>
+    <string name="eye_open">Open</string>
+    <string name="eye_closed">Closed</string>
+    <string name="eye_unknown">Unknown</string>
+    <string name="eye_with_score">%1$s · EAR %2$s</string>
+</resources>
